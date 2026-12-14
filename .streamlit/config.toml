@@ -1,0 +1,42 @@
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[server]
+port = 8501
+
+# Dark navy "Fund Manager" look from the project report (Figures 3.4-3.6)
+[theme]
+base = "dark"
+primaryColor = "#4d8fcb"
+backgroundColor = "#0f1720"
+secondaryBackgroundColor = "#18222d"
+textColor = "#e6edf3"
+linkColor = "#7fb8e8"
+borderColor = "#26313d"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+baseRadius = "12px"
+buttonRadius = "10px"
+showSidebarBorder = true
+paddingTop = "1.5rem"
+metricValueFontSize = "1.6rem"
+metricValueFontWeight = 700
+greenColor = "#7bd389"
+redColor = "#f07070"
+orangeColor = "#f0a64a"
+blueColor = "#5b9fd6"
+chartCategoricalColors = ["#d4a85a", "#e0a3a8", "#8fc479", "#7fb2dc", "#c9826b", "#b98ad6", "#6cc3b5", "#e8a24a", "#a3b4c6", "#d98fb3"]
+dataframeHeaderBackgroundColor = "#141d27"
+dataframeBorderColor = "#26313d"
+
+[theme.sidebar]
+backgroundColor = "#111922"
+secondaryBackgroundColor = "#18222d"
+textColor = "#c9d3dc"
+linkColor = "#7fb8e8"
+borderColor = "#1d2731"
+primaryColor = "#5b9fd6"
+codeBackgroundColor = "#18222d"
+codeTextColor = "#e6edf3"

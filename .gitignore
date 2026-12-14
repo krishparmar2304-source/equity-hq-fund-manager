@@ -1,0 +1,14 @@
+# Your personal data and API key live here - never upload it
+data/
+*.db
+*.db-*
+*.bak
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Streamlit secrets
+.streamlit/secrets.toml

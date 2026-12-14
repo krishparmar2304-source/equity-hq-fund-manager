@@ -1,0 +1,92 @@
+EQUITY HQ - FUND MANAGER
+========================
+Your own portfolio tracker for Indian stocks, mutual-fund SIPs and IPOs.
+It runs on YOUR laptop. Your data never leaves your computer (except the
+questions you send to the AI).
+
+
+FIRST TIME (about 10 minutes, only once)
+----------------------------------------
+1. Install Python
+   - Go to https://www.python.org/downloads/ and click the yellow
+     "Download Python" button.
+   - Run the installer. On the FIRST screen, TICK the box
+     "Add python.exe to PATH"  (very important), then click "Install Now".
+
+2. Unzip this folder somewhere easy, e.g. Documents\EquityHQ_FundManager
+   (Right-click the zip > Extract All. Don't run it from inside the zip.)
+
+3. Double-click  setup.bat
+   A black window opens and installs what the app needs (2-5 minutes).
+   Wait for "Setup finished!" and press any key.
+   If Windows shows "Windows protected your PC", click "More info" > "Run anyway".
+
+
+EVERY DAY
+---------
+Double-click  start.bat
+Your browser opens the app at http://localhost:8501
+Keep the black window open while you use it. Close it to stop the app.
+
+Tip: right-click start.bat > Send to > Desktop (create shortcut).
+
+Want to look around with made-up data first? Double-click demo.bat
+(it uses a separate practice database, so your real data is untouched).
+
+
+GET STARTED IN THE APP
+----------------------
+1. Settings & Backup: paste a free Gemini API key
+   (get it at https://aistudio.google.com/apikey). Needed only for the
+   AI Stock Analysis and screenshot import.
+2. Add your stocks:
+   - Tradebook > Add trade  (type the NSE symbol, e.g. TCS, HDFCBANK), or
+   - Importfolio > upload a screenshot of your broker holdings, or a Zerodha
+     tradebook CSV.
+3. SIPs > Add SIP: search your fund, pick the exact scheme
+   (Direct / Regular, Growth), enter amount, date and start month.
+4. Open the Dashboard.
+
+
+WHAT EACH PAGE DOES
+-------------------
+Dashboard        Value, P&L, XIRR, you vs NIFTY 500 with the same money on
+                 the same days, sector & size mix, top movers, reminders.
+Holdings         Each stock at average cost, live price, P&L, results date.
+Tradebook        All buys/sells, realised profit by financial year, dividends.
+Importfolio      Screenshot (AI reads it, you check) or CSV.
+SIPs             SIPs valued with real NAVs, yearly step-up, XIRR, lump sums.
+Portfolio News   Latest headlines for your stocks and watchlist.
+Stock Analysis   AI chat acting as a long-term fund manager.
+Watchlist        Stocks you're tracking with your buy/sell prices.
+IPOs             Open/upcoming IPOs, subscription, GMP, 0-100 confidence meter.
+IPO Allotment    Your applications, registrar links, actual vs meter.
+Notifications    Everything coming up: results, SIPs, IPO dates, price hits.
+Usage            Are the free data sources working? How much do you use?
+
+
+IF SOMETHING GOES WRONG
+-----------------------
+- "Python is not installed": reinstall Python and tick "Add to PATH".
+- Prices show as cost / no chart: check your internet; press Refresh.
+- A stock isn't found: use the NSE trading symbol (BAJFINANCE, not
+  "Bajaj Finance"). BSE-only stock: its code + .BO, e.g. 543320.BO
+- IPO data missing: NSE sometimes blocks automatic requests. Use the
+  "Add / edit numbers" tab on the IPOs page to type GMP and subscription.
+- AI says busy: Google's free tier is sometimes busy; wait a minute.
+- Port already in use: the app is already running; check your browser
+  tabs or close the other black window.
+
+
+BACKUP
+------
+All your data is in  data\fund_manager.db
+Settings & Backup > "Download backup" every few weeks. You can also export
+everything to Excel there.
+
+
+IMPORTANT
+---------
+For personal tracking and learning. Not investment advice. GMP numbers are
+unofficial. Results dates are estimates. For tax filing use your broker's
+tax P&L report.
